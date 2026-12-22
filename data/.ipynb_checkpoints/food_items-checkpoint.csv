@@ -1,0 +1,11 @@
+item_id,item_name,category,selling_price,unit_cost
+1,Veg Thali,Lunch,70,38
+2,Paneer Thali,Lunch,95,55
+3,Fried Rice,Lunch,60,32
+4,Masala Dosa,Breakfast,45,23
+5,Idli Sambar,Breakfast,35,17
+6,Samosa,Snacks,15,7
+7,Veg Sandwich,Snacks,40,20
+8,Tea,Beverages,10,3
+9,Coffee,Beverages,15,5
+10,Lemonade,Beverages,20,8
