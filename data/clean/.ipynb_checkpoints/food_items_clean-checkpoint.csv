@@ -1,0 +1,11 @@
+,item_id,menu_item,category,selling_price,cost_price
+0,F001,Samosa,Snacks,15,8.0
+1,F002,Masala Chai,Beverages,12,5.0
+2,F003,Cold Coffee,Beverages,40,18.0
+3,F004,Maggi Noodles,Fast Food,35,15.0
+4,F005,Veg Biryani,Main Course,80,42.0
+5,F006,Chole Bhature,Main Course,60,30.0
+6,F007,Masala Dosa,Breakfast,55,25.0
+7,F008,Paneer Wrap,Fast Food,70,35.0
+8,F009,Veg Burger,Fast Food ,45,20.0
+9,F010,Gulab Jamun,Dessert,25,11.25
