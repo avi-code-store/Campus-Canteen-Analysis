@@ -1,0 +1,124 @@
+date,day_name,day_type,event_name,is_exam_day,is_event_day
+2026-08-01,Saturday,weekend,,No,No
+02/08/2026,Sunday,Weekend,,No,No
+03/08/2026,Monday,,,N,N
+04/08/2026,Tuesday,Weekday,,No,No
+05/08/2026,Wednesday,Weekday,,0,0
+06/08/2026,Thursday,Weekday,,No,No
+06/08/2026,Thursday,Weekend,,No,No
+07/08/2026,Friday,Weekday,,no,no
+08/08/2026,Saturday,Weekend,,N,N
+09/08/2026,Sunday,Weekend,,No,No
+10/08/2026,Monday,Weekday,Club Orientation,No,No
+11/08/2026,Tuesday,WEEKDAY,,No,No
+12/08/2026,Wednesday,Weekday,,No,No
+13/08/2026,THURSDAY,Weekday,,No,No
+14-Aug-2026,Friday,WEEKDAY,,No,No
+15/08/2026,Saturday,Holiday,Independence Day,N,N
+16/08/2026,Sunday,Weekend,,No,No
+17/08/2026,Monday,Weekday,,No,No
+18/08/2026,Tuesday,Weekday,,N,N
+18/08/2026,Tuesday,Weekday,,N,N
+19/08/2026,Wednesday,Weekday,,N,N
+20/08/2026,Thursday,Weekday,,No,No
+21/08/2026,Friday,Weekday,,No,No
+22/08/2026,Thursday,Event,Freshers Welcome,N,Y
+23/08/2026,SUNDAY,Weekend,,No,No
+2026-08-24,Tuesday,Weekday,,No,No
+2026-08-24,Tuesday,Weekday,,No,No
+2026-08-26,Wednesday,Weekday,,,No
+2026-08-27,THURSDAY,Weekday,,No,No
+28-Aug-2026,Thursday,Holiday,Raksha Bandhan,0,0
+2026-08-29,Saturday,Weekend,,No,No
+2026-08-30,,Weekend,,FALSE,FALSE
+2026-08-31,Monday,Weekday,,No,No
+2026-09-01,Tuesday,Weekday,,No,No
+2026-09-02,Wednesday,Weekday,,No,No
+2026-09-02,Wednesday,Weekday,,No,No
+2026-09-03,Thursday,Weekday,,N,N
+2026-09-04,FRIDAY,Holiday,Janmashtami,No,No
+2026-09-05,Saturday,Event Day,,No,Yes
+2026-09-06,Sunday,Weekend,,No,No
+07/09/2026,Monday,Weekday,,No,No
+08/09/2026,Tuesday,Week Day,,Y,N
+09/09/2026,Wednesday,Weekend,,No,No
+10/09/2026,Thursday,Week Day,,No,No
+11/09/2026,Friday,,,N,N
+12/09/2026,Saturday,Event Day,Annual Sports Day,No,No
+13/09/2026,Sunday,Week-end,,N,N
+2026-09-15,Tuesday,Weekday,,0,0
+2026-09-16,Wednesday,Weekday,,No,No
+2026-09-17,Thursday,Weekday,,N,N
+2026-09-18,Friday,Weekday,,N,N
+2026-09-19,Saturday,Weekend,,No,No
+20/09/2026,Sunday,Weekend,,No,No
+21/09/2026,Monday,EXAM DAY,Mid-Semester Exams,Yes,No
+22/09/2026,Tuesday,exam day,Mid-Semester Exams,Yes,No
+23/09/2026,Wednesday,Exam Day,Mid-Semester Exams,Yes,No
+24/09/2026,Thursday,Exam Day,Mid-Semester Exams,Yes,No
+25/09/2026,Friday,,Mid-Semester Exams,Yes,No
+26/09/2026,Saturday,Exam Day,Mid-Semester Exams,TRUE,FALSE
+27/09/2026,Sunday,Weekend,,0,0
+2026-09-28,Monday,WEEKDAY,,,No
+2026-09-29,Tuesday,Weekday,,No,No
+2026-09-30,Wednesday,Weekday,,No,No
+2026-10-01,Thursday,Weekday,,FALSE,FALSE
+2026-10-02,Friday,Public Holiday,Gandhi Jayanti,No,No
+2026-10-03,Saturday,Weekend,,No,No
+2026-10-04,Sunday,Weekday,,No,No
+2026-10-05,Monday,WEEKDAY,,No,No
+2026-10-06,Tuesday,Week Day,,No,No
+2026-10-07,Wednesday,Weekday,,No,No
+2026-10-08,Thursday,Event Day,Techno-Vista Tech Fest,No,No
+2026-10-09,Friday,Event Day,,FALSE,TRUE
+2026-10-10,Tuesday,Event Day,Techno-Vista Tech Fest,N,Y
+2026-10-11,Sunday,Weekend,,No,No
+2026-10-12,Monday,Weekday,,No,No
+13-Oct-2026,Tuesday,Weekday,,N,N
+14/10/2026,Wednesday,Event Day,Campus Placement Drive,No,Yes
+2026-10-15,Thursday,Weekday,,no,no
+17-Oct-2026,Saturday,Weekend,,No,No
+2026-10-18,Sunday,Weekday,,No,No
+19/10/2026,Monday,Weekday,,No,No
+20/10/2026,Tuesday,weekday,Dussehra,No,No
+21/10/2026,Wed,Weekday,,N,N
+22/10/2026,Thu,Weekday,,no,no
+23/10/2026,Friday,Weekday,,0,0
+24/10/2026,Saturday,Weekend,,No,No
+25/10/2026,Sunday,Weekend,,No,No
+2026-10-26,,Weekday,,FALSE,FALSE
+2026-10-27,Tuesday,Weekday,,No,No
+28/10/2026,Thursday,Weekday,,No,No
+2026-10-29,Thursday,Weekday,,Yes,No
+2026-10-30,Friday,Weekday,,No,No
+2026-10-31,Saturday,Event Day,Alumni Meet,No,No
+2026-11-01,Sunday,Weekend,,N,N
+02-Nov-2026,Mon,Weekday,Guest Lecture,No,No
+03-Nov-2026,Tuesday,Weekday,,0,0
+04/11/2026,Wednesday,WEEKDAY,,No,No
+05-Nov-2026,Thursday,Weekday,,No,No
+06-Nov-2026,Friday,Weekday,,No,No
+07-Nov-2026,Sat,Weekend,,No,No
+2026-11-08,Sunday,Holiday,Diwali,No,No
+2026-11-09,Monday,Holiday,Diwali Break,Yes,No
+10/11/2026,Tuesday,Weekday,,No,No
+2026-11-11,Wed,Holiday,Bhai Dooj,N,N
+2026-11-13,Friday,WEEKDAY,,No,No
+2026-11-14,Saturday,Event Day,Rangotsav Cultural Fest,No,Yes
+15/11/2026,Sunday,event day,Rangotsav Cultural Fest,No,Yes
+2026-11-16,Monday,Weekday,,No,No
+2026-11-17,Tuesday,Weekday,,No,No
+2026-11-18,Wednesday,Weekday,,0,0
+2026-11-18,Wednesday,Weekend,,0,0
+2026-11-19,Thursday,Weekday,,No,No
+2026-11-20,Friday,Weekend,,No,No
+21-Nov-2026,Saturday,WEEKEND,,No,No
+2026-11-22,Sunday,Weekday,,No,No
+2026-11-23,Monday,Exam Day,End-Semester Exams,No,No
+2026-11-24,Tuesday,Exam Day,End-Semester Exams,,No
+2026-11-25,Wednesday,Exam Day,End-Semester Exams,Yes,No
+2026-11-26,Thursday,Exam Day,End-Semester Exams,Yes,No
+2026-11-27,Fri,Exam Day,End-Semester Exams,No,No
+2026-11-28,Sat,exam day,End-Semester Exams,No,No
+2026-11-29,Sunday,Weekend,,N,N
+2026-11-30,Monday,Exam Day,End-Semester Exams,Y,N
